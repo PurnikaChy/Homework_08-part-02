@@ -1,0 +1,37 @@
+@media (max-width: 768px){
+
+    nav{
+
+        padding: 15px;
+    }
+    nav .menu{
+
+        display: none;
+    }
+    nav .btns{
+        display: none;
+    }
+    nav .Micon{
+        display: block;
+        font-size: 35px;
+
+    }
+
+    .hero{
+        padding: 20px;
+    }
+    .hero .content{
+    width: 100%;
+}
+.hero .H_img{
+    width: 100%;
+}
+.hero .content h1{
+font-size: 45px;
+}
+.hero .H_img{
+    text-align: center;
+}
+.hero .dots{
+    display: none;
+}
